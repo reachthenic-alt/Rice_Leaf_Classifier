@@ -1,0 +1,6 @@
+model,best_validation_accuracy,final_validation_accuracy,macro_f1,status
+Baseline CNN,0.849765,0.821596,0.836531,baseline
+MobileNetV2 transfer,0.873239,0.868545,0.874714,SELECTED
+MobileNetV2 fine-tuned,0.854460,0.854460,0.856574,rejected
+MobileNetV2 geometry augmentation,0.859155,0.849765,0.857796,rejected
+MobileNetV2 aspect-preserving,0.854460,0.849765,0.858944,rejected
