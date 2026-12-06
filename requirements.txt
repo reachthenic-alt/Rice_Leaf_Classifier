@@ -1,0 +1,6 @@
+tensorflow==2.21.0
+numpy
+pandas
+scikit-learn
+Pillow
+matplotlib

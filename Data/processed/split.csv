@@ -1,0 +1,1430 @@
+path,class,split
+Data/raw/Bacterial Leaf Blight/312380040_666514341810864_640069108703250035_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310989352_452640626791616_6700188349420952797_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312814131_5737346553026808_4825949185555821636_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312832518_549472323680260_2663611904166783782_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311332387_657230612713643_6199394551710473389_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310732056_882974596404588_3333536589152760246_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/309935720_624667676025618_6020341465910782064_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310116581_5529911123723324_4187199742885998953_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315203775_830516898283616_2907511732247535087_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312156860_1303276270474197_3862165336192323356_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310206284_656083739226753_3914532778220688758_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310204379_844905173419386_2433971113517325536_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314451539_1835505676788232_3371884482373564247_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312124793_2094179050769487_8295648045246142761_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313854034_491226366111736_6843130050787536538_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312567234_1137342777156531_6664665408580704339_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315288471_652278516358984_6474206586868454970_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310068205_3277307199265837_3560960330579466291_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314908866_1572489049861194_2745779637557302996_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312262792_903324473966751_5231161925546916462_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312376726_506582041393533_6134942179223141876_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312372571_868246384178924_1560286390148884930_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310559329_690131362347145_6658353345499358807_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312203278_5366371953471241_8735366072359109211_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313016481_5867146806663135_5094170152353790410_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310800911_1086292778725443_5354534637381279077_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311441515_1079990362543994_6288708335709485111_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311146649_1109249426367992_2020093549392706267_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/306374173_668849494858593_3766180290570057808_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310290439_684785263013773_6826715026678719745_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312785445_1599618183789246_6785072920701701173_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311996253_708829197508056_1204240679350468183_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314999191_865432541298738_5106694513451358739_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314991235_1781177362259728_2375544211862643572_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313531062_1123370891907164_288597222568799908_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315016546_2218749368305006_5076810308451690999_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311958416_856690878677156_2200993711463183195_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314548529_1364720347607678_1648343751211277692_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312974194_2709532582801460_3219081549650181894_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310939144_520951129667148_9028737506706713083_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310067670_1460212497800616_8263437998853540163_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315518389_1748571678849511_9171680535233049298_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313474843_811852343475263_5798374518245765759_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310786053_1525316674560353_7049264138852649689_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310408699_822627472279758_1254045115159679670_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310572527_877480326964706_6234914540895705397_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314463837_5702007336511438_8700558555560432166_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310959560_1164934114442829_2311022066141502967_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310077906_1096335294401000_358816161487578227_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310618161_749865946301961_566346251077039014_n (1).jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314415059_640803711164560_6347233167110396111_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310469690_2436748673143286_2677182688110486122_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310078353_660589472106425_3907303379127533192_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/309927186_1142612546377118_9049401921745677073_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315112385_1760978674281935_194414106869409992_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311162571_5469448139777618_6986294095882567716_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310301288_829532258098749_271686150820095018_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/309887257_1206708786950023_3999718091796316686_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312825899_918213142479666_8187078238093186601_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310398982_1743511802696734_8223560625839530939_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310117662_659620325688598_7388704243788229374_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313488018_1544669256051042_2288142598022210757_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315101941_371070788540716_8224649232538059011_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315089161_651317073354981_3643435809460826645_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313125469_1532710907153871_4052787896055209520_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313202214_984414079628034_5421652704516354868_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313789844_438648228421486_791084882802911761_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310962820_3246774055651160_4343341207776874939_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310973863_659588705790448_79279918050844787_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315103065_5765950963474243_5937345883256512876_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312665151_823751822349646_2099650976172566029_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313201251_810379590028458_3127202997446956919_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312533724_527055925932704_529721116070509117_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314439181_819540292697799_4616355629563509887_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312460599_615434820370384_4814049240850019307_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310824213_855040892191393_2275687619532873530_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310839695_5693966490642265_4289994576722985164_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315107087_1171245770130671_2229195706849003534_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313092833_3347182755503283_5311448066645106633_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313335724_680172380155038_5711655244716331428_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311296765_525129705864898_613330793096347451_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310807976_811879566593115_3526807662723242232_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312265952_860714698675407_8304289516212089109_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314401729_523319616043432_4076016159667800144_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/309889467_1034938934566619_5421307974573115033_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310415196_863381368363076_2835015746818951626_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310828816_690325272284589_9142632844752404553_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311900983_689802402358732_3634352778830511459_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312501455_701030871075552_5552237118172408186_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310399965_525487952452987_1097327620810210042_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310674255_5604488246310964_3622111877303547733_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310860211_1195211697757300_6481156105053704010_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313004913_3389591657947614_3495100598670456610_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310073971_435370668776339_6035196133024949050_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315009589_1782680888761755_205823445997496934_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312899709_676667683828905_3129524143857991819_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310111298_562164032386723_1187157458750245682_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310421506_682212046823295_7959506462679908202_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310854028_435802855205808_7539885840348190946_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310559970_1213671542697262_8535261898640007138_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312203280_1112869256098748_5917544327451324383_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313480265_703472411381217_4218896468161941377_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310543147_457255739652955_3429368353373351621_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314989868_534931571427059_7838929276660168273_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310431608_945940750126887_1669829760117063812_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310719042_561579772636310_4450666158229352919_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313116912_431918332474198_784020068876008549_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315086347_507127591472883_5806831084092326784_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310464616_851545286273413_4316228521924337719_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311120128_827872505301907_5738768674890653677_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313296761_807379907162244_3739428451411564338_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315027221_1538525549906371_9169566106709057222_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312472792_444886301126098_1501912677559689732_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314029427_1474908556324251_8704600103163320252_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311155755_667001898417987_5463193008355939533_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/309906799_2995311924109055_1548035455363112562_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313827047_434148212214126_4413127387676911482_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310806656_1155600812023590_376145728074683356_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/309917130_705181374368022_7708826739424719878_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312665151_8320432917998191_1604786143188951266_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312216982_865720758115042_5955277785360983136_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314635055_786524529119140_9186089258053961087_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312708295_658525155897001_2690667916063653321_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310551734_1878080685878412_6304500458457326559_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314598396_535855474615564_5258295899288853222_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312735367_788952488860882_5846495993529613836_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310252428_829038964986259_6100403909234475320_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312915118_662477082240879_7201080361578101744_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/316100811_1187208431886572_9196050605949563222_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315103057_1111400676175700_5432031046975784486_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310108465_1274344353360521_4050189809060602811_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311006291_1283093285821857_4533140281566325969_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311316953_2333723993468631_1150700993852292418_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315109192_653319659728355_4967674981338515450_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312366899_848781659487265_7905190979807373086_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313190303_841405017284368_6724129714613041782_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315107778_5614062285347913_4261856392199548789_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314496509_810216386943549_7270184481671125128_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314355869_1099539654040045_6996823663406357561_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313517573_1530247807422505_3741303846692974961_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312925345_1156721908267660_1075663843189959229_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312307012_1137047957009667_5775483781927203184_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312544784_688879059321101_6372406967365528103_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310246564_645862093898606_4326219695700720633_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315930074_1075350293144099_1989168563865613542_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311150408_1181671116062665_4258769257725963297_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312005263_671890507987285_3104310052928250043_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310114150_1326246238112132_6368990570522175941_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314410853_1119103932308053_5933860079944818362_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310011901_727491482067925_2927973224257730841_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311173558_1078001522862587_6821030613800710079_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310068882_691272839033182_5139952364170529372_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310068205_818588019449923_3913899021171820655_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313797027_521015683244868_2452302897003697668_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312183275_656322959375215_4017854485040632635_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/309950589_1096526231050520_832987334448539271_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310425396_1159231851666855_6998416759931708991_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310640932_1155806921733557_1536466671256326621_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313184079_3469583136607090_449427817064877970_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314441983_2244418075720062_4174869389399198009_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/308400042_1457149698084155_2460803779325392734_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314402079_3286041288337304_8955342581891349412_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310670396_429378569378476_2079842306408630720_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312144415_509177034425217_5689135141004163658_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314429060_589187009361649_7522663317960405558_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312814140_676724064091604_719715407509556462_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314376862_786742659055499_1521945375934901831_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310245436_530123098626208_7344551422469112740_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310828818_801077407864911_6593082883199240119_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314072790_834891124599416_4941628278594523902_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310335563_689649512083368_5156866007167643059_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312168283_695866688628163_6057433753176077367_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312497633_493821666106853_2003525939535835671_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312270228_804664440820807_2302721452737006100_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310614783_415402003974119_8541969504061395281_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312978871_660758595666798_3325351575029013031_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310099266_1114310669474495_1151059898472155262_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311265233_657558655877043_5865489749184376197_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310287299_803094234309195_4665509542057031227_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311241844_867069184651555_26029076582327398_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313288395_1379966989200457_645103067676935316_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/287707627_871778014004060_726758636943332730_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315103069_682543376486399_2331184656930360648_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312975402_1528136661036791_1394897624014877779_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315109344_490554359521669_3605999754783295753_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310600434_509085124429604_8918712258124914972_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312990018_1337846716966826_4711896998053243296_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314404506_780148943082485_5897280051167182181_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314860880_1269561237234922_2030127976134928341_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313918636_1533100613781539_3758552531449923107_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314397624_435216292139693_3187008454940169565_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314393577_661221312389182_6637831798883137321_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310106462_1093880197983588_1411787509327726484_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312646122_640566951102447_2555335777393358146_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314028895_801848780916809_8811364587906290773_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/306768571_5705896816098704_5324870073207477777_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311905670_494313549327013_3366459603905626498_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310464016_1164415064492054_7219545344180247598_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314923345_1130901067547900_8004910236694075430_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314502779_544122287528925_5404724053188449320_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312918593_812923126632902_6109964321710625166_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310852417_3265459660435599_1909107167551415250_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314644652_703448734631594_5743254173818613983_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313857637_831454774572196_484695248932998142_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312134552_1074778793216195_7727199800077020230_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310974927_491049266314337_8022843233606053562_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315077827_621088336473764_8668136715430723613_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312912387_542087637738188_9057210992686544035_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314506181_2214276502088148_8611441168398325446_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312240092_427147422938967_679263528616862535_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310227896_2359522557534803_874180533767999718_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314351327_808863677041455_5740930604287503069_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/316050249_3162601460622353_2004653722111855928_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/315106325_522197449759150_6261279372278398762_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314574999_1353767665365023_4727371206751064709_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311215805_2327211210781483_4316745845371875045_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311279607_8500016796705278_1785616972798444820_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313368565_2901629056648728_1986317717129065125_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310406638_441712651261553_8445621227755511487_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310816588_683444686539952_5848690206784441184_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313927021_678147093672689_6312163041575514342_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313216803_856009255430748_230503132216514310_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310974928_1248138435919353_5243267489632069214_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312115862_868821337579765_6672153462436386912_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312706214_427375179400683_5301068537977839772_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/313377554_884564552529914_7976321575616993713_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311866964_567071142085825_622814194050866011_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/311950185_1181251602817107_2793916819747041864_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312704681_795162698218208_1051476981153219409_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314697782_5612750502150745_5814902332967440189_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314585873_500957292090998_2790838066914251733_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/310487840_1291281128080362_8434485632634687911_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314410540_822820188940428_2126467225077651625_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/314121731_1145899412694737_3396488001877568627_n.jpg,Bacterial Leaf Blight,train
+Data/raw/Bacterial Leaf Blight/312305620_840412667306112_5109935503413715418_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313391547_893590681654312_977410686022984017_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313290041_487455263360439_5527203075568716606_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/315104143_1206895939923217_5543788513976286344_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/311228557_3354837764782169_1347128547830875125_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312362021_897971174434056_4612567614879769508_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313856946_1833550937021923_5512337559482885285_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313987825_643470467424649_5538335259530142053_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/314990569_2958429804456984_2635856298122951277_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313272390_828425448210000_7218589833982451236_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/311994481_1554859204947566_3246896678956371692_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313529323_632659951929018_5164044943661756511_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313390589_1512623025830711_8179220880642290492_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310399369_540025967958207_1299660027449913615_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/315112603_5904872452931613_6623045049893129241_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310488167_3283636195219120_6710492829285452029_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310910786_497041972358154_3724793616908977131_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310646560_492327916186305_3033082180337223512_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312964669_454960753440897_8478428658294630974_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/309914121_499573125434843_7502151446289468963_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312990018_1136540447236375_5043220856020100086_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/311039233_647379983529818_3179780877140814952_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310103066_1336526506753515_6186056900445065534_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312358944_1165312637746496_9080282855795945222_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/315103063_624143302825103_7132876366463172174_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/311877206_850779099448782_7344538294085096936_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/314702573_523287219813784_9055721019609953534_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313455391_1101637010529676_1240998423287300582_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/314441579_508227617897984_5101677207747213181_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/315531765_1673445079719873_5494100703377762286_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310773473_503921111704958_8483945229256166615_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310186129_1587918904994279_3358023107928269316_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/311466345_1063398244336523_5655169926138422138_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310974891_450883127170242_460585121222718338_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312562418_839362653763759_9061241516002192433_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312701781_1737299809990745_2445287125465582583_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310671193_651962683328428_2392190712301200676_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312662581_465466095568796_6078116808070006939_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/313387124_524718646179149_2682641858435266165_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/315183999_790535685577645_6340853242658624367_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/314994201_1390162368477722_8862583186667038312_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310348568_1576915136115241_4061210897780894592_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/315109280_1334075877408768_3043399210035198683_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/314675712_625650222639071_2589804356355308691_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312109408_775761866918297_6977507205127226856_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/311024973_1610391142753270_631261596346559709_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310073451_670400287776430_8623490334686936705_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310118366_792036068554166_3778291304245694531_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/310853518_1159479021645279_1488304423547265573_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312656411_465523942147125_5077802567650565707_n.jpg,Bacterial Leaf Blight,validation
+Data/raw/Bacterial Leaf Blight/312117365_3213264032297783_6825796052983078457_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/314593313_2288775861301246_3006187957377964012_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310242655_462324529121851_7634462214048329274_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/312708644_1280225746108999_5061069931412327781_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310448020_682310889868060_4681830072878013283_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/314472624_964919151565455_3531763840417720217_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/313443110_443164957984102_2372957647976202316_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310071915_444203177660926_6518706998211739864_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/311442085_3290982681175106_6220041470786268097_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/312492836_921608635883654_5040495292452316542_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/312602648_1233624923888692_5205660825053270302_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310321695_687983289408936_7725850286696211803_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/312729215_2367073810112328_6929513737770592226_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315110834_825434625377548_7799740694883268375_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/316177080_845639723533726_8267250599617390004_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/312430212_856443215361815_4156088728725466798_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310986458_1422967054894315_2215338726885638584_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310644021_808218650294002_2396455372290571328_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315101944_1297318541097689_5451123898314564856_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/312468370_5637100656380348_703247384194259115_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315176547_961944554678531_2072620674157332322_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310648809_1276299019880335_3987705849652034683_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/308023277_813205076492610_8884314140399816635_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/311922711_862621194774744_1639676549932614409_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315071468_2401943333288552_3485159411988415665_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/313364190_666995381649861_2601386126776133066_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310987026_3261889310716732_1126130837070880892_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/313075917_3424973521160379_7569098915164717131_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315208022_798774971206720_1687696613883098690_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310899607_1814307275582501_3557432218080740998_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/314678583_438510178466480_3607749174548309620_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/309949841_5556370191117231_3092019620081404905_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315103055_793382671749644_9052517081369098851_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/314357746_694845125075823_5816002003456285487_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/311127088_3070769586478834_593695714921536743_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310986470_827527985246219_5182457811937271935_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310298902_1613877562348531_1007280443627564728_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/309981324_5716773368401002_4567453957138815972_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310002278_817225236263649_3961895793977925231_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/313097918_877942733376868_9194036881977719275_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315074520_5751664111539900_3631585951625988479_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310271125_854878082364909_969723976098953938_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/314551869_1138758503423341_1674044700241260944_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310348569_496418645770619_1973838462801256641_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310553566_2995830284047527_316969068202881531_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310989352_840479063762307_7205381542363703990_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/311176948_1173457476855843_8876369629576747934_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/311903426_838983637128251_2126702621483037354_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/309944835_403163421908295_9126692865745592080_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/310408699_496897225830087_237703061076680073_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Bacterial Leaf Blight/315262988_659326702239981_4957574645755378364_n.jpg,Bacterial Leaf Blight,test
+Data/raw/Brown Spot/315285784_834642564406283_3135547978717655405_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310166255_8397939406945445_2537616112883189039_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312543158_1535564896911975_8790435692373126595_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313521607_2935141333457692_6365098809202735581_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314580999_5503515786370001_3031398001200277706_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313839151_1512509475894873_2957257885488620837_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312926591_709349247371085_1561864667575996091_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310997509_578806160671820_2590837107383300728_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/308308969_1158070344844591_368051609697725308_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309962532_861398241722730_4166811756916713153_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314382668_1142392413131890_4642286598799239154_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309939907_1298534884255323_1747386383395765499_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310835321_3253575268305521_4194507410517847799_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310658884_446068057647401_6642037205738559820_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310958148_807649880308425_292737329862633011_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312217600_2173196119533853_7591157869470821724_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310823410_418061953701303_2392965091483809066_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310552937_663060611980047_7867110391988752020_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311873170_1292561338206591_2970536920858156407_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310949660_1699018083827986_56126341270983836_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313497222_1182350742356260_5290045930983092519_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311213447_1111101009548880_9186270975712037966_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310068201_974682670600775_2172701830537907723_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313507057_1514928955694609_1492636158783579161_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314411012_787021242366649_5043583151562013626_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310456200_860362441810426_2125457529938607800_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314403959_412809837726615_3425650493758437022_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310125872_562390022555910_4194683443636044021_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313079003_681191920262202_6988357429358526175_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313343929_527753235548244_7427689794941281736_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310591531_647596893482328_2416547431702864403_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309996257_480800110695748_6992653624216699035_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314679770_472008061475256_3088224257870849867_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313201251_1360785834659276_1671577078989613552_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312316744_578052897456678_8878432331654448719_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313848161_1283580309108341_2525421339042143756_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313982795_1148588266065201_978676265172239895_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311271897_1056552061707110_5402107187246718929_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311300529_496557825753120_7006532035661778892_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310184338_712786060181148_6045441015911569486_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310910786_1513395185739435_204951998156743921_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309493078_674517544280445_2780755483028955674_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310235967_705575307176920_6174025801346000024_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312468370_467936182144882_9198694886679060052_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315077830_792639481827514_8300753796232755874_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310412950_3299455947038250_6118699778973115620_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314080532_557378226226410_3977761834456156449_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314113258_493930932804086_7003408735421398601_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313886118_459647506271197_7186982696650057808_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312656423_1886260965042253_4104566990259317701_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313201251_1279540446137615_4527461508937194296_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310310726_521973126475182_1577311798757957966_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313780514_868414660828438_7501140312432378251_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310949660_683939402972570_2384416694152309614_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309953967_1351192915416250_8181016055482165956_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313190730_867262601121613_4659600057425030114_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309926482_543090584297337_3614563266431093962_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309909525_2499918870173412_1188415515568731275_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310104735_514443447243614_5741446641291179102_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310509792_5559735287442458_3971883232493130140_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312122856_1167298270561140_2414166199220239812_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314468783_787196999050898_4238190933447609878_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311431730_432763282267257_5061788090332940654_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313100040_2997063293772408_2121424917163754721_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310108465_513514257115787_8697196049310722085_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311869507_654707029438611_4227447126501839018_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312450370_1200425843914858_2691683223786668142_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310600431_1176906219620409_5572658965513226166_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310077906_692868602038815_1527612901872866553_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313507059_687911266004453_2238914050500173857_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311966500_1218844282308245_2136710182395461767_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314914670_3288213108083345_3503386539476326102_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310646878_652622709743689_4280957580249613305_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310091333_655570942821741_6999184718027168547_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311386232_685870439447238_1373729858025101687_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311040835_1082378245793340_3748689263983894360_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313527189_843167327134071_8289772897838938874_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311073757_672101004374904_1475839309996704675_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310464731_2095864390596693_7529287577372319351_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310818069_530673785156674_5674307323228277295_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310426342_1297660331049973_5517302091758027512_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311021703_1507971309689477_3485279124224682658_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312983874_859760771819001_131939447506262278_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313088562_5276220615823216_3949357152659744167_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312207002_2741301756002006_8386953099903781042_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314923157_539197087571514_8591771152756420979_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312894972_1104945293497646_1918185069297066553_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311161314_829598394755680_4737991771902303326_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310661186_680508230184016_1666128555220764955_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312149269_1304740540260222_2269084485641565875_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312990612_815521916323792_8011887704274325683_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309958158_1574264802991543_3732718783421117392_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315090181_511040484415475_501719187235376817_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314078646_569039298559942_1240593749695925494_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312851479_1584426495351573_7607532617817906551_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314496508_832188851450129_3949600698718863168_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312599184_5789777247745082_6383773596011309887_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310968022_509822557521186_5444277443482914274_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314002624_3136045473374649_708243515860012079_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310071915_490449669710602_3589257402027487119_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311277018_1953567501515058_7969272057765421987_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310807976_1267804150453137_2952585295063268243_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309953022_725741598999109_8842452746849133819_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315532239_557495366186340_7408530394173486829_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310690626_807803723801286_3580362136413475553_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313218339_2107899189412026_6678791404989715775_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312493995_518891206821158_2451505034306284224_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311953561_412065494318391_2659692527148639224_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313841367_886737832496256_3356739023714713080_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312701781_3203358663309803_8048151636091502591_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315181632_619130999956574_6092454196105885976_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313122966_3357308827891884_5607156245178439381_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315532476_678564123619299_2314158013159928732_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312673622_1400262767178257_3465454752664560964_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313292780_616438710166241_8433472569148000157_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310062871_1876024519400996_8219913860789849669_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311380503_1351490178930581_846371559059730686_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312109407_1220699645455560_2742647944434764488_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314460390_1283878442463186_6741471866538760147_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311377246_810766993317222_9100351975254516487_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313916932_2020659934783822_4577738886421413429_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/316041923_803682534254590_8305339248818396829_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312462597_1340965113373984_7107727838575005015_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310853531_652581173058231_1063835090034377594_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312918593_3019054218387911_6260339169932920433_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313921450_5196670513767037_4792001202803130901_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314909411_840232823692333_8663297012923790195_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310413706_406779671529288_6083541172236119468_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312411158_398111535753549_7820183711646867822_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315111874_660996902279870_7720110767850067310_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315497380_1295206221267803_1595982017898207424_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313044741_940161667365135_8176943767780723505_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312814751_497951362394840_2572588937313993891_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311977195_1310726413011036_3359377035045024594_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310408699_581222973762479_3034583721755206178_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310015336_557923699425815_1708555633980798458_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310574100_3177827532469376_3606010084420014810_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311057508_913574306621065_7934301880931283898_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310479672_1548736808895214_1122183377644120885_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313781090_507682281373522_2089694049691707996_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310227896_1156794111890459_7330375921245463272_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313471489_507105181355779_6643479046716805490_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312468839_1155393468739536_7446444415184539186_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314493944_896629368719715_6174451010360346064_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311417279_802982790934579_6928591112788404232_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310943241_449647463945146_639634782995154368_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310977568_1514622672347385_8736818964133698049_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313920622_540390544155560_4529905783466902933_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312168694_869198991062369_2282186203934686543_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314529399_537487667824391_2423738442387014019_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310503754_3406179269667322_6868493276527715507_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312468839_883410106373406_7427785833496039760_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312285453_1846453892358024_562901013174433459_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311216422_438794945077183_6633890714686824563_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312657031_501514062025673_1489350545664885358_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310538123_800092631250475_2661903395682189719_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314836160_686022666252685_2388751079063871472_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310230697_687200202593410_773732709845143863_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313026176_2993191530826747_2009825573964015015_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313512745_1168304934102850_7313338003394803090_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312743599_2996132730681639_1015794871523886221_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310090427_533931768138521_5214171824331083059_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314066540_808080653609255_4419829392342996875_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315092006_5840330365988599_5190716989043173993_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310824228_524471822554248_358818164046999562_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313465036_823869582222083_6764479244017405113_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314441577_2092691457598438_8028060264829702049_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313476491_3175701916074728_527524997302136500_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311052757_578359977380937_3643681530688443368_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314691830_3284950125103632_3153144999633685146_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310082918_871415177202516_5002521107004828589_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311982221_1269766160475674_6749695651504417821_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312483884_1135763497066114_1872967696229782204_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311462290_1523806308136409_1620723249680699873_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312960922_525831542403279_2981497864395214871_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313288716_691003395531457_4469374338787993945_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314493944_434540202166130_6724789783015710950_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310885383_815755239635944_8200766767589677304_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310658174_1811366175890472_634044558163658478_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310246263_629224232229317_3057882260199121970_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314392161_523010439434403_4571452848046606078_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314441983_854258495994149_9085209384012503446_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312915611_5393961817379901_3138009470531982446_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311124288_475510674646539_1867154576088742452_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/306636683_1075699563116434_3688220584841276761_n.png,Brown Spot,train
+Data/raw/Brown Spot/312473726_1347140749453800_8586112422622010727_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313498066_535157491452250_1329302867298406929_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309946730_2973301759636647_3744589297634946481_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313787284_5605262332924023_8290024618087006306_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310240474_1067068477295579_1067343616679042913_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311316953_1222914088643370_3433756191131106554_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310804511_648697216660190_3587973030833937162_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313137344_453066063659459_4539515531255138182_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312657031_3058400534452532_1328461594379077604_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311416513_1109471589709308_8180735797175148639_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312503446_540164490875263_2001101002353738981_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314762837_830823594906665_3631159329207564654_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314640601_709961973358128_4798426186434847938_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310600434_673533360790656_5382092698552622711_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310907388_3266484753614015_2615133480251311747_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311396297_829005278365176_1374891973416584192_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313037588_1389630804901347_61214276780093632_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313203978_1481994085643046_5405086585397455603_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/314928674_1132940953994475_5783303463284993329_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311330755_540922951205269_9047410166727285240_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310232432_916004359371667_480001528006557110_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313933080_876168170054115_3203624880911853400_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310076727_857027329056921_1136202015508284715_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309914653_1176550713259738_1105670629556489780_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313788732_658467679019784_6012187736439260086_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311202622_681717036612752_636487386220260721_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312112038_3412358252419684_455379211809313426_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313196278_785443535888737_6085952194869446721_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311057508_665142201662772_2586560655691049853_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311922711_653462639606123_2554408956699866739_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312926107_1174445859865737_8382402113262465598_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313008866_496520642436904_2924966479548296923_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312491989_1463091247434685_6471606596499252519_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309964523_2318278248336267_948119003886079338_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310466281_445412417740074_3454842528657237988_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310572005_585774859972846_8887018455851724965_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310824212_668508701381573_7641199740375120880_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310243653_1175890976471607_174154916313519198_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/311977195_1557255631363450_3642511899748077977_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309914645_512032790836766_3232278334211904072_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313873555_679701266830562_7608209160872213402_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310397769_1160405084550868_5795423925770958169_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/313021143_670068854703164_5946638557118877665_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312542524_535800327990654_1398698022178015049_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312626918_1064003364271971_6918153625436859637_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310549204_862490201570514_2698855657437861283_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310618169_1095591744338175_6293196138231764647_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310966908_460000666237274_4340544923399777166_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312624476_1542725682816824_8317943095646573923_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/315101357_875258810168304_6328451652199300794_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310360089_591896359375980_4721300831126999238_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310984154_694067871853184_2163653223673718597_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312705278_904176174300596_1023886317679089896_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/309933374_813227523318866_5419753912257273000_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312754257_1461968737658444_7812299738048516497_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310789414_904359843869479_2426029954085555124_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/310070338_1221984858350826_7709976709562904139_n.jpg,Brown Spot,train
+Data/raw/Brown Spot/312200158_2052677011592758_4127150590826511509_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312507714_625422329328078_3227556915707526033_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310138548_585933979969601_3292203972379903687_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/314517615_3247310182157760_4133044286808674124_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310413706_542920307667959_7271112821702146072_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312605447_859952318778629_4075546059769046499_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312415299_824724295458341_4435560014065582603_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312713631_2630739317057681_4271562754030695868_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312016287_5257096791062384_969213634235200911_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312568870_539931711306532_4791649090066758558_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310828816_3348217798776258_724187761063625091_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/313013515_449283840610204_7718562001052880566_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312503446_666739771742720_6762388731615910390_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/315111727_1257256914842639_765387376634031605_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310644021_563178102237151_1801329210829339387_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/309949831_1336776450479892_2221528534198295843_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312650022_1590933194698091_8842488122149296381_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310633591_435998688516676_4687821410676363321_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310568407_1600675443720770_3405254753128624442_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310987026_495529472618032_469706044882835937_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/314475046_449615730696969_2020808720417944523_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312605472_3216861428528922_2417221825122347717_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312216426_427424412918302_4487343712450077075_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310273432_860229471821624_5544502880723430289_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/311043994_3234524246878187_6853227440626132597_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/314449111_3385199401747010_1733313334172839935_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312250047_1501595143682656_6875401553277024264_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310008198_1320242232080932_4364812681009576646_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312326382_3211361932446366_6682615499917169209_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/311428112_1137683283546380_8377865949876745685_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310009622_1110367876295321_5321306325847120324_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310433287_1170527013537104_2288436462912475998_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312713315_800827291014467_3360469540928375428_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310515645_429000562741465_2293056403644865098_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/314897354_1068355603852774_6702650815049470796_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/309993664_1567873237000612_7794085351818485330_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310531220_463358079230548_4330153429928501160_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310116800_2633953446742264_5075079932730326382_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310367674_1269873143864271_5071878590540429049_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/314657099_484002436885994_2177909731256155998_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312704681_1564966897290914_2672687311402357149_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/313904672_526861012614721_3175874261717514500_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312837208_452364840339763_5950782252438415365_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310552940_1513055385866693_5202646752382774347_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/311130886_426783756282010_6214404032701960436_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310440595_437763975176397_3421827152598261933_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/311994477_808004087120124_4789279673069325208_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/308278744_606334647906871_7109375032890807056_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310011903_461069906169423_6180653117817214589_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/311238271_3583923715161873_9176656190329904768_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/312673622_804776877418000_5769243431422334528_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310240154_653748513071128_7809190233150817814_n.jpg,Brown Spot,validation
+Data/raw/Brown Spot/310069559_844675403226330_7800477233685291706_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311052757_1662312644170393_664664330632009953_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313200257_1800922796935491_8912526736572429090_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313367123_671899961314140_4138694422553878803_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/314503450_3450819201904812_8236415469040261609_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310828063_1446078215877474_1905737522057351903_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/312127844_572747297942794_8506920159216579211_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310844257_509440641199570_5702343190639353102_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311285716_1159560954663132_2971789968105334662_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311215314_451765910395630_6401476738363950100_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310551734_6208035492545976_1642254191197766220_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/314589722_2117316805128700_9017813880459002249_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310301753_3256048104662186_7766892706666530682_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310401093_1145771346047730_890553304188097791_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315016712_445045054471624_6038365941329369149_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310448892_865948157757587_1575096072039838138_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310279124_1308745899888984_1786932448113474810_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315441571_1085626215414943_185580167438404121_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313905884_1541156186329606_6073291171599025418_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315231791_678232013697601_8184602897231972298_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313549376_556381899657306_7967741370575984897_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/314598876_699510691701820_1277708613828209943_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311408901_519141103418762_4335388543255097599_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313843566_448312090764650_153050250218982431_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/312785445_494747079380367_5564936186963074528_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310552937_2304234059764535_643117186335999333_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311296765_978416633114600_8053663257899152685_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/312418780_528454468732938_8639071520617950282_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311026301_667593804714222_1324197971946391729_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310108464_434577971983783_3352364910713725183_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/312182903_888814375834945_724937048690758269_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315518994_655956559597171_6356719280846853770_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315528173_800099651085389_2576233260830535491_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313443110_623853019516830_3637481474544736728_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310862149_2316976765132110_2200817704905796416_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313792446_1180428119542131_6726753210234874025_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315258105_1121822611851832_6151382853616864934_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310252934_458496419686388_869526501005796402_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/313981249_1160269761589507_4774587326214898658_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/314717655_875312090546753_4643848658424466249_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315310250_1257634864795249_3192148898317066974_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/309856581_1540544999720159_3167110615008965834_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310115075_498868342299013_3194400662650127897_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311486043_851216852725879_4856467563986000375_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/312966504_673218164375266_4041043239838845621_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311406569_1095409827827436_6560628508321962026_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315097556_651623386416300_315809802883710010_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310448023_2785363404931753_357066214047467928_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/312508600_850099849677212_4932547305293176252_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311140425_1168751807079842_3950150907155685313_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/310996256_842961983582812_6278524794023676205_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/311486043_1306022510155226_6152244108715750966_n.jpg,Brown Spot,test
+Data/raw/Brown Spot/315526987_700198001332805_5532396989396921167_n.jpg,Brown Spot,test
+Data/raw/Healthy Leaf/IMG20231027090803_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091151_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091001_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092616_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084124_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091818_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090933_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091846_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090300_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084720_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093010.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084349_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090257_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084115_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092242.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084408_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092907_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027085857_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091201_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083741_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091621_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083218_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091933.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092957_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084837_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091949_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083906_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092940_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090808_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084302_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084732_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083607_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093101_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090836_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090736_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083440_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092427_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090452_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093619_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091440.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092100_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090321.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092658_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091230_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084916_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091940.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093535_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090303_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092339_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090848.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083456_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091400_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091653.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090252_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091426_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083140_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084901_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090311_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027082814_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091754.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090250_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091247_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083408_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090248_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090355_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093151_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083843_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092937_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092438_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091318.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084803_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083550_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091532_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093025_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083930.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093129_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083426_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092121_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092433_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090224_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093521.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084401_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091708_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092220_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090232_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091419_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084032_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084611.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084655_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090315.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084059_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084743_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027085849_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092418.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083711_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092612_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092621_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083641_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083903_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083315_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027082956_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091806_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092737_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091120_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090219_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091031_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084417.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091458_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090402_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092648_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091126_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092913_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084226_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092637_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091550_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091524_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083600_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090523_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027082943.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090939_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091335_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090755_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093204_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084815_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090354_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083820_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084017_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093150_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090212_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093139_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090500_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093153_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093122_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090510.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092945_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093116_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093053_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093200_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091016.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090411_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093043_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083535.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091640_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084926.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084620_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091217.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092329_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090456_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090915.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084637_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090829_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084040_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090340_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092449_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090419_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090223_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090331.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091956_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090504_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093006_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083007_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027085910_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090749.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092711_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092236_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027093532_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027090859_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027085919_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092643_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027092406_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083701_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091224_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084830.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027083617_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027084450_01.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091353.jpg,Healthy Leaf,train
+Data/raw/Healthy Leaf/IMG20231027091700_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091207_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083504_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027084139_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027090255_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027090239_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091628_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091135_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027092031_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083121.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091146.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083630_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027084849_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083946.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027092414_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091902_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027092919_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027093110_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091239_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083959_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027090227_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027092230.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027084555_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091759_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027090436.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027084332_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091112_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083655_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091558_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027090447_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083727_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027084433.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083921.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027091344_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083100.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027084212_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027084521_01.jpg,Healthy Leaf,validation
+Data/raw/Healthy Leaf/IMG20231027083123_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092155_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083228_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092721_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092250_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083446_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027091450_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027084350_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090205.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083351_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090925.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092134_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083045_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090438.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083512.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092630_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027084539_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090318_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092623_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092141.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027084708_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027093149_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092927_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092203_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027085904_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027093145_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090415_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027084313_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027085837_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090243_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027084603.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083324_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027084048_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090422.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027092859_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083809_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027090323_01.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027091433.jpg,Healthy Leaf,test
+Data/raw/Healthy Leaf/IMG20231027083526_01.jpg,Healthy Leaf,test
+Data/raw/Tungro Virus/310115832_638971484630477_7092380302409656064_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091411.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092718.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091956.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/307087578_1497954137346716_8074518751848465199_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091629.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092514.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_083734.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092337.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314404506_865258634888614_6971945189331854511_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092034.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091225.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084835.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315066326_834327244474901_2483939669096820473_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092232.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310644021_3325504807726129_1969690517648212982_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310268752_449730560606251_4593279629437682934_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312026965_822061342180180_7673092683367473646_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092249.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092005.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310235967_692038872077734_8233959099719107321_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313873854_820326195876699_5906180163809761447_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092323.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314394073_671538744357470_7705598235426245776_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313398992_1315020555911491_3726555706906212414_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092008.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092116.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090557.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314589722_571824921370602_7539411785133746912_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091544.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091637.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091032.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310687929_978876909743878_7668343769964729222_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084437.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091218.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310303607_1165121824416340_747132358305290768_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090510.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311294950_5540820316037623_2782916142505585909_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091152.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092903.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091616.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311124014_487515326672920_2288132983398637297_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311887696_695884595261718_5685289833719088513_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091458.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310268038_804696484123301_1985871416987943438_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312889488_574444127855327_2024543328451872117_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084901.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309480331_1464580340692640_5619545751329618325_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314482390_520646716746233_5655409664379156959_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_083303.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090526.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091307.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311301160_1990546277804789_8529153620771004201_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091053.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091542.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092309.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312700371_432518065710171_8063987810203739467_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092129.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092428.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311408901_801224157650005_3413420887903183641_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_085008.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084800.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092711.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/305281543_476048271149769_1345474471593407586_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090724.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092318.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312506789_516224180377390_4965560825398796231_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092916.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091902.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090338.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313484323_518419956806699_174373109191847387_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092741.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314395070_1448074705684187_8049018624220246452_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312193568_803821240698170_510594501575197999_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315203775_1069188537093572_5855798005229584370_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313934186_388312766763583_1976798813798940065_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091244.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_083016.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092201.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084306.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315109272_2915040742138888_1729940556233483712_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090449.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310059906_648718010165408_9111129139756640564_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312097851_799244964519043_4647236552895719733_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092243.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092326.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312892745_1220328658516055_685874829593176905_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310832534_2182558585286556_3064366352706517468_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310949137_475181868050032_5643835808243661523_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310000293_1098310987537090_6322717086135563663_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312011898_660767788847500_3941963218308031261_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310766233_1144477363111023_990541891346526775_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_082950.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312564696_5503339866409591_3912351667139695221_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312201200_682722439795341_8854308435112613352_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092253.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313290051_850042486148444_822354297154567821_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092756.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312531062_1583975688689866_22141460678968472_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314382778_884843319601001_2862530816243692118_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313857273_845611629966309_5300173381159104037_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091345.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312441817_517686766648970_828596623368045386_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092823.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314028893_1622067174877071_7808986505635627781_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311011284_618860806687490_6184160514985253202_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310206884_584493210148153_4275495300891282291_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084232.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090746.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091746.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310532980_683162163178692_7597889448881133211_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312379173_660196672356452_7373936849988029036_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313495486_470382545192555_2756626687553123422_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310101275_849836282727887_931394239994161265_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092737.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090814.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091238.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092316.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092246.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091505.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312667199_1182424129359032_5166349958032193148_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091612.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311421857_1104574683529185_2639210763774619633_n (1).jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084711.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091622.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314028358_5567512366635128_628155748766921754_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313113847_1497363217428791_1754163908149482870_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084339.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092416.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084731.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091045.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091910.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310240156_941625033387517_6502489587316622626_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092432.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092921.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310727994_681313779998217_2631106456169043158_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313291681_1117183462320763_4544527238876029244_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310842908_896274255112692_2735851284286739229_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314614191_1099824580720251_1039674675470385223_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091708.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311958416_702332527899167_8337027578548737849_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310114150_2878360552307799_9030656098792189011_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092721.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091259.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312229733_1558214171265614_8336671811768937959_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092203.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312665146_1059703718003281_3135594726137138436_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084842.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091138.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091941.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_083715.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091401.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310073746_641071220902093_1844154564457607035_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313085369_820257655899205_7250061022939215882_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084520.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310905712_676731077353571_1226416667545354658_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315007538_1174828136803187_7011927899512427534_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090324.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090533.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091119.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310310727_1837906706550600_2119869081175796951_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311982774_497216262461714_3029253594789800980_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314201050_440125971423808_2497348725556524603_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310080827_457367869857837_7203426182418778053_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313867371_788722312232114_7238672527911587421_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084058.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313446882_450904437061335_297193400785572983_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092420.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090807.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314588491_547783773851268_472072504543659331_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310754268_519232116767959_5981375087941134508_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_083032.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310287443_9038792376134549_6977333361332373890_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092837.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314930260_1818579975157463_1601302891408416777_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314626494_2199997793512760_5689096446062356111_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091921.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092707.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309950784_1400191223847825_1082688536218990528_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311945743_1130454914309359_1109530908743137201_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091527.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091215.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090417.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311328303_671228877910493_4748948475799566782_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091434.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312927053_825508138651506_8827131309970384464_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310414486_711033726562335_2654656506430722548_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091340.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092450.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310977133_557053889758233_7902809781452832866_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091951.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/316156693_462972815742038_5002376687948776758_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313919787_653042286377809_8052498550560339053_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313518552_496330772456746_8117639314293867317_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_085023.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310858682_1157260805227050_504034491669553958_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312027383_1345748869523035_572647338936946650_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310470779_794875571608690_8000422143451305191_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310274378_498973912279317_8565466750188486747_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_082937.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310414448_487949023286030_5183288363010753439_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312624486_675060277291867_7528285692741017397_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313202978_1333936047416451_9197963406124724448_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090714.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092106.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315025168_885942549514958_410968716638224833_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312133344_3428750697409610_9134336873871728995_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314395606_609116287620389_1268526298742992498_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310887121_433725515418425_8329625995980831063_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091552.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090629.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092749.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092026.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311471795_811109150121472_4164395137124423428_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092018.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312926105_517806066934989_5404921941017014336_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_085114.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_085108.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312584511_797351931346927_3523327868034010467_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092436.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313199222_3243493292576710_7474365912712924818_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310517900_535047628013452_188626495743857687_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091256.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310012597_815087263051277_2857872179504552006_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311290581_1174947579773623_4915588994811508522_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084935.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091347.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091156.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091125.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090901.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311289922_1245167219362347_6537231354775006236_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310000293_3467146783513572_5799773669428981004_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091020.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_083941.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310091332_520694346331411_2052371814305115005_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092844.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310464016_795714631508840_4328718470423110809_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092227.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_085057.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091405.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/307724583_619334003160590_6908966497817736856_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312629699_1411737855902554_5296360051612735934_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092237.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309953848_848882896547823_20400691071425205_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310554810_512720707445384_8489204493411512142_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084556.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091354.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084453.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092334.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310992297_5757601620928763_6689482061341883117_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310104735_1563603237424825_2848177413329468665_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092908.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092220.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312207002_1204119966810165_6916516093249879724_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314769275_837343170814007_9214366391944388348_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310705175_688693755811520_2723304770977161261_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310180475_5721477531224330_1862080541967900866_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309926485_661575525361211_8667938868942051720_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310253654_839268957321041_7259669799050819404_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092352.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312481659_1269343737181405_1223348796224830154_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313476972_518088056839420_8197203860285959253_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092447.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092211.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314928918_3409685039301547_8314632096972478031_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312570002_656634889304715_6252336098531220253_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315204449_1196227437960472_520187089584785187_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090934.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312551832_1418171448707219_4402475644198271515_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090821.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311074308_514751183892118_2717955295308456702_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310330766_3293283674245085_5197938768122015021_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310090427_798882844546270_2705517204061326425_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310488167_826891445284261_8834833935576097200_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092805.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090422.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092148.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309953848_5646894845347853_448600926339126591_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090705.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312312812_506500381535641_2480379998116933346_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314135897_5489632167795385_8471131514195232333_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090914.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092410.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092358.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/285130074_1958566287669306_5779024507956012822_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092051.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084445.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312470292_855767878929265_2110265727004027892_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314929536_514257187251721_8473283268031593647_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310816596_4932092406894303_4101681100577008840_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313021143_1282445042549529_6438995739058750194_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311905670_493385039521759_6639495290559951934_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312915150_498487428903457_5308885668375378577_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311252736_872221660685039_72166961851318318_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092344.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314477857_1176513739629605_4596039316625462930_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310826482_903845010497475_946149415401065093_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313027206_1765914717118418_1931279656672544143_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092224.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312629690_1950704055134883_7933430699209201621_n (1).jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310115832_795098784901126_5828849780582886280_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092830.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314416116_493741476053347_7753319753361491463_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309930035_616661363588862_7059469319010392906_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310405604_1547648199028432_13448007881822863_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313105712_656378519380332_5313047930818402880_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091959.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315007074_651721123355694_3989185851432014261_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315146239_1249007172612735_8062719497942942747_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311378852_1005025434221404_1147904174313826797_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309954763_812750029983606_6035929305074607338_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092217.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310853987_808922100224499_1782628690862739867_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091800.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_084914.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090755.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310864115_680848040068733_297764260615056490_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313474843_1238166350248747_3707222436565427985_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091205.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092403.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090833.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/312380040_491412266276635_8013958576201577137_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092855.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091535.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092938.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309821639_502462041941786_3523493796833777290_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092553.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/313521611_427973569486439_58910322981629660_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/309987036_1260428421402878_7563233421972400824_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315085202_1625996471194958_6659674365267875090_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315005960_535107358462566_1004311371707062439_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090919.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314437223_675004010809155_2113406423094481702_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_090623.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311964463_665795595199651_8728135720238096675_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314478760_1541757819664010_929515794713908471_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/314466146_1066596810682934_1186717844039819600_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_085148.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092530.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/311124010_952353622391471_5418530257230415945_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_083634.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/315331502_3315153622084393_4739035234098185129_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_092031.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/20231027_091002.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/53cc0012-5762-4e8d-a4fe-38d0919fde0f.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310613168_645574633772642_193586395774156356_n.jpg,Tungro Virus,train
+Data/raw/Tungro Virus/310831574_458152639761879_3761783135168318975_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_084215.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_090655.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/309834544_1734586700260709_991547985444882083_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/313479416_896481901758297_3784707154000360244_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/312424914_659303268900332_8036795355042233890_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_090729.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/312319966_682698013505066_4348395650474933352_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/314412150_658301555665728_5783422646742614176_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091252.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_084615.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/312733642_5992270867460528_3274104348813363464_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/314663031_5623907384368921_6401477014431942583_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/309953022_1153827685530326_5148005179114895078_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310794444_5566048033503368_8677618128368401793_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092301.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/312811595_523964712917208_6773961654921321697_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091201.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_084702.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092549.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092913.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310166255_3160429967601256_6298213693638421337_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310997509_948650016018116_1256797957062704030_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/0a854ee6-4eb7-4a97-8c9e-064b78f96d92.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310008197_560884219090009_8295696486399650342_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/313791326_506608397856473_3402084890261817697_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_090612.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/314411318_662438788806690_4503523376677602665_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091608.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092038.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_085126.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/314982106_892201005107374_3268459391229799877_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_084322.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310206884_643854170860834_5690548384887000617_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092500.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/311039238_698668801694257_5281982016457142340_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/314026876_672345550929921_7581328621022457094_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/309950782_484950463598154_7805033458252585635_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/311396297_501459351916871_5192016517817698735_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092542.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092144.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091014.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_090454.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/311151036_5554131108036912_1277920390382865385_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092109.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092152.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/315112388_703565500789296_7591840507813831220_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092229.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/314392161_1892003577811837_4999010892914295676_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/313276290_810675610261440_6365694331633909071_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/309930325_820783729253983_3223355523480106890_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310851825_516937643401410_5833091596939407809_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092759.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310430707_562678052339311_9134216316141936573_n (1).jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091130.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091821.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_092818.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310965605_2097293530661359_342849557705737694_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310058458_5435377266574873_8991017856371085014_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/315091661_434064708914940_6396229293228550745_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091112.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/312493993_536559831209033_2944407188601078758_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/312537215_1197917324271245_6821966797154988651_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/313473800_662257422148252_5996496500964280352_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310386967_640800180850901_489249241632020439_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091703.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/311156425_5670613863029210_5647177995040242266_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/312545686_672993700881462_7107649582821136971_n (1).jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_083908.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310443905_790751088677435_8922078220628597498_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/310359156_859753515195754_4139812278162868234_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/311228557_1256624291562373_5006144916115853738_n.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_091445.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_085137.jpg,Tungro Virus,validation
+Data/raw/Tungro Virus/20231027_084127.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091556.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310542088_652404423164808_7307972691943922793_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092113.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/312218559_496435832529811_7452354127649073607_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092753.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_084424.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310503754_3377964169111722_5053301515091256141_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/71080e5d-e7ce-4440-b648-ab9d84215ab4.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/314995769_2022730978117313_5970444149640206168_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/309935720_654882102743273_6639414839224862608_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310124726_2227322190762154_164120697270318229_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/309953022_836481064334892_6320986830440369757_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091729.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092504.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/311450265_869361227772637_8060160036185063201_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092012.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/315109192_376288577988389_3200960401410133787_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092926.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_090701.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092803.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/315007538_540685001401362_2199739754622281192_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310304355_642685684071363_2949118793663218513_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/313297072_2018173358376655_7387558375491251387_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/312430528_1137183750248070_570644524148386317_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/315102597_1266038787574065_7208802774790833818_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092022.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/314710147_853163099035730_4425646008139630060_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091027.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_084737.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/314931739_3194467547471355_6785017293421829101_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_090817.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/313351797_1221711848408711_2416508152275846788_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091652.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_090906.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310935045_668649344644230_7340995907597209416_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091416.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310166255_809485707004206_2941236105033104728_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_090600.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092729.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091233.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/313008522_529867318988872_3780625405221698725_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/7a04390e-76de-41e5-a98d-bb53c22061f0.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310448892_674315764255050_3698112518923791099_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310818053_5630234907045670_453401267910908838_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/312830527_992982388324320_7406514724990505039_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/312786876_841817763798870_7613152504738535985_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/9f13923f-66b4-43e9-84e3-a94e6aa15712.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091453.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/311307115_821670192489845_8017563545608434427_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_084918.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092853.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/313934765_514512747253323_7096188968606116547_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/311450267_523683082982950_6831924632383006359_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091906.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/311477801_829411965149992_4505844150502370083_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091927.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091450.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_084245.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091945.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092933.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310470784_851149216096291_218887264537295503_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/311327088_5651260414921821_5734679146610198150_n (1).jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092840.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_092533.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/14fd1f33-d623-4c6e-9ab3-26a95ad4afae.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/682569f9-1ecb-4260-922f-5801c4682aff.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_084949.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/310227896_861699958363810_4646590070449898376_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091106.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091511.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_090945.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_085049.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/311025707_1127815761219760_6638192155412520177_n.jpg,Tungro Virus,test
+Data/raw/Tungro Virus/20231027_091645.jpg,Tungro Virus,test

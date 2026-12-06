@@ -1,0 +1,214 @@
+path,true_class,true_label,predicted_label,predicted_class,confidence,correct
+Data/raw/Bacterial Leaf Blight/312305620_840412667306112_5109935503413715418_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9743711,True
+Data/raw/Bacterial Leaf Blight/313391547_893590681654312_977410686022984017_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.8047514,True
+Data/raw/Bacterial Leaf Blight/313290041_487455263360439_5527203075568716606_n.jpg,Bacterial Leaf Blight,0,3,Tungro Virus,0.7127127,False
+Data/raw/Bacterial Leaf Blight/315104143_1206895939923217_5543788513976286344_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.92923194,True
+Data/raw/Bacterial Leaf Blight/311228557_3354837764782169_1347128547830875125_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9735216,True
+Data/raw/Bacterial Leaf Blight/312362021_897971174434056_4612567614879769508_n.jpg,Bacterial Leaf Blight,0,3,Tungro Virus,0.502785,False
+Data/raw/Bacterial Leaf Blight/313856946_1833550937021923_5512337559482885285_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.99779737,True
+Data/raw/Bacterial Leaf Blight/313987825_643470467424649_5538335259530142053_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.8523674,True
+Data/raw/Bacterial Leaf Blight/314990569_2958429804456984_2635856298122951277_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.98791784,True
+Data/raw/Bacterial Leaf Blight/313272390_828425448210000_7218589833982451236_n.jpg,Bacterial Leaf Blight,0,3,Tungro Virus,0.41950482,False
+Data/raw/Bacterial Leaf Blight/311994481_1554859204947566_3246896678956371692_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9011011,True
+Data/raw/Bacterial Leaf Blight/313529323_632659951929018_5164044943661756511_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.99808615,True
+Data/raw/Bacterial Leaf Blight/313390589_1512623025830711_8179220880642290492_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.55847335,True
+Data/raw/Bacterial Leaf Blight/310399369_540025967958207_1299660027449913615_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.99836034,True
+Data/raw/Bacterial Leaf Blight/315112603_5904872452931613_6623045049893129241_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9971674,True
+Data/raw/Bacterial Leaf Blight/310488167_3283636195219120_6710492829285452029_n.jpg,Bacterial Leaf Blight,0,3,Tungro Virus,0.6670703,False
+Data/raw/Bacterial Leaf Blight/310910786_497041972358154_3724793616908977131_n.jpg,Bacterial Leaf Blight,0,1,Brown Spot,0.6694836,False
+Data/raw/Bacterial Leaf Blight/310646560_492327916186305_3033082180337223512_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9285496,True
+Data/raw/Bacterial Leaf Blight/312964669_454960753440897_8478428658294630974_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9705356,True
+Data/raw/Bacterial Leaf Blight/309914121_499573125434843_7502151446289468963_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9835169,True
+Data/raw/Bacterial Leaf Blight/312990018_1136540447236375_5043220856020100086_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.7564668,True
+Data/raw/Bacterial Leaf Blight/311039233_647379983529818_3179780877140814952_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9984831,True
+Data/raw/Bacterial Leaf Blight/310103066_1336526506753515_6186056900445065534_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.508797,True
+Data/raw/Bacterial Leaf Blight/312358944_1165312637746496_9080282855795945222_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.99951744,True
+Data/raw/Bacterial Leaf Blight/315103063_624143302825103_7132876366463172174_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.4089684,True
+Data/raw/Bacterial Leaf Blight/311877206_850779099448782_7344538294085096936_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.96139115,True
+Data/raw/Bacterial Leaf Blight/314702573_523287219813784_9055721019609953534_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.51585716,True
+Data/raw/Bacterial Leaf Blight/313455391_1101637010529676_1240998423287300582_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.60145086,True
+Data/raw/Bacterial Leaf Blight/314441579_508227617897984_5101677207747213181_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9920449,True
+Data/raw/Bacterial Leaf Blight/315531765_1673445079719873_5494100703377762286_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.99749845,True
+Data/raw/Bacterial Leaf Blight/310773473_503921111704958_8483945229256166615_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9726695,True
+Data/raw/Bacterial Leaf Blight/310186129_1587918904994279_3358023107928269316_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.8360581,True
+Data/raw/Bacterial Leaf Blight/311466345_1063398244336523_5655169926138422138_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.89544314,True
+Data/raw/Bacterial Leaf Blight/310974891_450883127170242_460585121222718338_n.jpg,Bacterial Leaf Blight,0,3,Tungro Virus,0.6736198,False
+Data/raw/Bacterial Leaf Blight/312562418_839362653763759_9061241516002192433_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.67472816,True
+Data/raw/Bacterial Leaf Blight/312701781_1737299809990745_2445287125465582583_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.99581677,True
+Data/raw/Bacterial Leaf Blight/310671193_651962683328428_2392190712301200676_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.78163755,True
+Data/raw/Bacterial Leaf Blight/312662581_465466095568796_6078116808070006939_n.jpg,Bacterial Leaf Blight,0,2,Healthy Leaf,0.4044554,False
+Data/raw/Bacterial Leaf Blight/313387124_524718646179149_2682641858435266165_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.99537814,True
+Data/raw/Bacterial Leaf Blight/315183999_790535685577645_6340853242658624367_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.67434937,True
+Data/raw/Bacterial Leaf Blight/314994201_1390162368477722_8862583186667038312_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.87575215,True
+Data/raw/Bacterial Leaf Blight/310348568_1576915136115241_4061210897780894592_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.83237535,True
+Data/raw/Bacterial Leaf Blight/315109280_1334075877408768_3043399210035198683_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9953186,True
+Data/raw/Bacterial Leaf Blight/314675712_625650222639071_2589804356355308691_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.92231417,True
+Data/raw/Bacterial Leaf Blight/312109408_775761866918297_6977507205127226856_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9403206,True
+Data/raw/Bacterial Leaf Blight/311024973_1610391142753270_631261596346559709_n.jpg,Bacterial Leaf Blight,0,2,Healthy Leaf,0.932892,False
+Data/raw/Bacterial Leaf Blight/310073451_670400287776430_8623490334686936705_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9995602,True
+Data/raw/Bacterial Leaf Blight/310118366_792036068554166_3778291304245694531_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.7842437,True
+Data/raw/Bacterial Leaf Blight/310853518_1159479021645279_1488304423547265573_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.9751233,True
+Data/raw/Bacterial Leaf Blight/312656411_465523942147125_5077802567650565707_n.jpg,Bacterial Leaf Blight,0,0,Bacterial Leaf Blight,0.5139451,True
+Data/raw/Brown Spot/312200158_2052677011592758_4127150590826511509_n.jpg,Brown Spot,1,1,Brown Spot,0.9987136,True
+Data/raw/Brown Spot/312507714_625422329328078_3227556915707526033_n.jpg,Brown Spot,1,1,Brown Spot,0.5898307,True
+Data/raw/Brown Spot/310138548_585933979969601_3292203972379903687_n.jpg,Brown Spot,1,1,Brown Spot,0.99915147,True
+Data/raw/Brown Spot/314517615_3247310182157760_4133044286808674124_n.jpg,Brown Spot,1,1,Brown Spot,0.99973637,True
+Data/raw/Brown Spot/310413706_542920307667959_7271112821702146072_n.jpg,Brown Spot,1,1,Brown Spot,0.99706167,True
+Data/raw/Brown Spot/312605447_859952318778629_4075546059769046499_n.jpg,Brown Spot,1,1,Brown Spot,0.9401923,True
+Data/raw/Brown Spot/312415299_824724295458341_4435560014065582603_n.jpg,Brown Spot,1,1,Brown Spot,0.9999927,True
+Data/raw/Brown Spot/312713631_2630739317057681_4271562754030695868_n.jpg,Brown Spot,1,1,Brown Spot,0.8654194,True
+Data/raw/Brown Spot/312016287_5257096791062384_969213634235200911_n.jpg,Brown Spot,1,1,Brown Spot,0.99994874,True
+Data/raw/Brown Spot/312568870_539931711306532_4791649090066758558_n.jpg,Brown Spot,1,1,Brown Spot,0.99968153,True
+Data/raw/Brown Spot/310828816_3348217798776258_724187761063625091_n.jpg,Brown Spot,1,1,Brown Spot,0.99947035,True
+Data/raw/Brown Spot/313013515_449283840610204_7718562001052880566_n.jpg,Brown Spot,1,1,Brown Spot,0.9991147,True
+Data/raw/Brown Spot/312503446_666739771742720_6762388731615910390_n.jpg,Brown Spot,1,1,Brown Spot,0.98265105,True
+Data/raw/Brown Spot/315111727_1257256914842639_765387376634031605_n.jpg,Brown Spot,1,0,Bacterial Leaf Blight,0.6400252,False
+Data/raw/Brown Spot/310644021_563178102237151_1801329210829339387_n.jpg,Brown Spot,1,3,Tungro Virus,0.37557766,False
+Data/raw/Brown Spot/309949831_1336776450479892_2221528534198295843_n.jpg,Brown Spot,1,1,Brown Spot,0.97858685,True
+Data/raw/Brown Spot/312650022_1590933194698091_8842488122149296381_n.jpg,Brown Spot,1,1,Brown Spot,0.99857616,True
+Data/raw/Brown Spot/310633591_435998688516676_4687821410676363321_n.jpg,Brown Spot,1,1,Brown Spot,0.9999654,True
+Data/raw/Brown Spot/310568407_1600675443720770_3405254753128624442_n.jpg,Brown Spot,1,1,Brown Spot,0.9970943,True
+Data/raw/Brown Spot/310987026_495529472618032_469706044882835937_n.jpg,Brown Spot,1,1,Brown Spot,0.90325814,True
+Data/raw/Brown Spot/314475046_449615730696969_2020808720417944523_n.jpg,Brown Spot,1,1,Brown Spot,0.51516724,True
+Data/raw/Brown Spot/312605472_3216861428528922_2417221825122347717_n.jpg,Brown Spot,1,1,Brown Spot,0.9996826,True
+Data/raw/Brown Spot/312216426_427424412918302_4487343712450077075_n.jpg,Brown Spot,1,1,Brown Spot,0.9999931,True
+Data/raw/Brown Spot/310273432_860229471821624_5544502880723430289_n.jpg,Brown Spot,1,1,Brown Spot,0.9999889,True
+Data/raw/Brown Spot/311043994_3234524246878187_6853227440626132597_n.jpg,Brown Spot,1,1,Brown Spot,0.99558604,True
+Data/raw/Brown Spot/314449111_3385199401747010_1733313334172839935_n.jpg,Brown Spot,1,1,Brown Spot,0.9865117,True
+Data/raw/Brown Spot/312250047_1501595143682656_6875401553277024264_n.jpg,Brown Spot,1,1,Brown Spot,0.7334301,True
+Data/raw/Brown Spot/310008198_1320242232080932_4364812681009576646_n.jpg,Brown Spot,1,1,Brown Spot,0.99592716,True
+Data/raw/Brown Spot/312326382_3211361932446366_6682615499917169209_n.jpg,Brown Spot,1,1,Brown Spot,0.9997828,True
+Data/raw/Brown Spot/311428112_1137683283546380_8377865949876745685_n.jpg,Brown Spot,1,1,Brown Spot,0.97236145,True
+Data/raw/Brown Spot/310009622_1110367876295321_5321306325847120324_n.jpg,Brown Spot,1,1,Brown Spot,0.95262784,True
+Data/raw/Brown Spot/310433287_1170527013537104_2288436462912475998_n.jpg,Brown Spot,1,1,Brown Spot,0.801938,True
+Data/raw/Brown Spot/312713315_800827291014467_3360469540928375428_n.jpg,Brown Spot,1,1,Brown Spot,0.99982893,True
+Data/raw/Brown Spot/310515645_429000562741465_2293056403644865098_n.jpg,Brown Spot,1,1,Brown Spot,0.9953865,True
+Data/raw/Brown Spot/314897354_1068355603852774_6702650815049470796_n.jpg,Brown Spot,1,1,Brown Spot,0.99943775,True
+Data/raw/Brown Spot/309993664_1567873237000612_7794085351818485330_n.jpg,Brown Spot,1,1,Brown Spot,0.99994695,True
+Data/raw/Brown Spot/310531220_463358079230548_4330153429928501160_n.jpg,Brown Spot,1,1,Brown Spot,0.49023247,True
+Data/raw/Brown Spot/310116800_2633953446742264_5075079932730326382_n.jpg,Brown Spot,1,1,Brown Spot,0.99984276,True
+Data/raw/Brown Spot/310367674_1269873143864271_5071878590540429049_n.jpg,Brown Spot,1,1,Brown Spot,0.988974,True
+Data/raw/Brown Spot/314657099_484002436885994_2177909731256155998_n.jpg,Brown Spot,1,1,Brown Spot,0.99352854,True
+Data/raw/Brown Spot/312704681_1564966897290914_2672687311402357149_n.jpg,Brown Spot,1,1,Brown Spot,0.9976483,True
+Data/raw/Brown Spot/313904672_526861012614721_3175874261717514500_n.jpg,Brown Spot,1,1,Brown Spot,0.99688977,True
+Data/raw/Brown Spot/312837208_452364840339763_5950782252438415365_n.jpg,Brown Spot,1,3,Tungro Virus,0.87180823,False
+Data/raw/Brown Spot/310552940_1513055385866693_5202646752382774347_n.jpg,Brown Spot,1,1,Brown Spot,0.97021276,True
+Data/raw/Brown Spot/311130886_426783756282010_6214404032701960436_n.jpg,Brown Spot,1,1,Brown Spot,0.99492925,True
+Data/raw/Brown Spot/310440595_437763975176397_3421827152598261933_n.jpg,Brown Spot,1,1,Brown Spot,0.9999682,True
+Data/raw/Brown Spot/311994477_808004087120124_4789279673069325208_n.jpg,Brown Spot,1,1,Brown Spot,0.9994351,True
+Data/raw/Brown Spot/308278744_606334647906871_7109375032890807056_n.jpg,Brown Spot,1,3,Tungro Virus,0.88439053,False
+Data/raw/Brown Spot/310011903_461069906169423_6180653117817214589_n.jpg,Brown Spot,1,1,Brown Spot,0.9980185,True
+Data/raw/Brown Spot/311238271_3583923715161873_9176656190329904768_n.jpg,Brown Spot,1,1,Brown Spot,0.9617391,True
+Data/raw/Brown Spot/312673622_804776877418000_5769243431422334528_n.jpg,Brown Spot,1,3,Tungro Virus,0.8268576,False
+Data/raw/Brown Spot/310240154_653748513071128_7809190233150817814_n.jpg,Brown Spot,1,1,Brown Spot,0.8606562,True
+Data/raw/Healthy Leaf/IMG20231027091700_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.99842274,True
+Data/raw/Healthy Leaf/IMG20231027091207_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.99618405,True
+Data/raw/Healthy Leaf/IMG20231027083504_01.jpg,Healthy Leaf,2,3,Tungro Virus,0.7322568,False
+Data/raw/Healthy Leaf/IMG20231027084139_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9987249,True
+Data/raw/Healthy Leaf/IMG20231027090255_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.69826955,True
+Data/raw/Healthy Leaf/IMG20231027090239_01.jpg,Healthy Leaf,2,0,Bacterial Leaf Blight,0.61368126,False
+Data/raw/Healthy Leaf/IMG20231027091628_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9999627,True
+Data/raw/Healthy Leaf/IMG20231027091135_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9995923,True
+Data/raw/Healthy Leaf/IMG20231027092031_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9994553,True
+Data/raw/Healthy Leaf/IMG20231027083121.jpg,Healthy Leaf,2,2,Healthy Leaf,0.96807355,True
+Data/raw/Healthy Leaf/IMG20231027091146.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9999397,True
+Data/raw/Healthy Leaf/IMG20231027083630_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.99702436,True
+Data/raw/Healthy Leaf/IMG20231027084849_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9966701,True
+Data/raw/Healthy Leaf/IMG20231027083946.jpg,Healthy Leaf,2,2,Healthy Leaf,0.999767,True
+Data/raw/Healthy Leaf/IMG20231027092414_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9916051,True
+Data/raw/Healthy Leaf/IMG20231027091902_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.98785454,True
+Data/raw/Healthy Leaf/IMG20231027092919_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9855433,True
+Data/raw/Healthy Leaf/IMG20231027093110_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.98830914,True
+Data/raw/Healthy Leaf/IMG20231027091239_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.99736136,True
+Data/raw/Healthy Leaf/IMG20231027083959_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9501573,True
+Data/raw/Healthy Leaf/IMG20231027090227_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.98993534,True
+Data/raw/Healthy Leaf/IMG20231027092230.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9600662,True
+Data/raw/Healthy Leaf/IMG20231027084555_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9999726,True
+Data/raw/Healthy Leaf/IMG20231027091759_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9999231,True
+Data/raw/Healthy Leaf/IMG20231027090436.jpg,Healthy Leaf,2,0,Bacterial Leaf Blight,0.45044875,False
+Data/raw/Healthy Leaf/IMG20231027084332_01.jpg,Healthy Leaf,2,0,Bacterial Leaf Blight,0.8743952,False
+Data/raw/Healthy Leaf/IMG20231027091112_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9943594,True
+Data/raw/Healthy Leaf/IMG20231027083655_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9999957,True
+Data/raw/Healthy Leaf/IMG20231027091558_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9892953,True
+Data/raw/Healthy Leaf/IMG20231027090447_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.99068344,True
+Data/raw/Healthy Leaf/IMG20231027083727_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.99872416,True
+Data/raw/Healthy Leaf/IMG20231027084433.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9999124,True
+Data/raw/Healthy Leaf/IMG20231027083921.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9745181,True
+Data/raw/Healthy Leaf/IMG20231027091344_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9999894,True
+Data/raw/Healthy Leaf/IMG20231027083100.jpg,Healthy Leaf,2,2,Healthy Leaf,0.999658,True
+Data/raw/Healthy Leaf/IMG20231027084212_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.9611746,True
+Data/raw/Healthy Leaf/IMG20231027084521_01.jpg,Healthy Leaf,2,2,Healthy Leaf,0.99304396,True
+Data/raw/Tungro Virus/310831574_458152639761879_3761783135168318975_n.jpg,Tungro Virus,3,3,Tungro Virus,0.97406775,True
+Data/raw/Tungro Virus/20231027_084215.jpg,Tungro Virus,3,3,Tungro Virus,0.9866919,True
+Data/raw/Tungro Virus/20231027_090655.jpg,Tungro Virus,3,3,Tungro Virus,0.9866805,True
+Data/raw/Tungro Virus/309834544_1734586700260709_991547985444882083_n.jpg,Tungro Virus,3,3,Tungro Virus,0.6224396,True
+Data/raw/Tungro Virus/313479416_896481901758297_3784707154000360244_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9735112,True
+Data/raw/Tungro Virus/312424914_659303268900332_8036795355042233890_n.jpg,Tungro Virus,3,3,Tungro Virus,0.6038927,True
+Data/raw/Tungro Virus/20231027_090729.jpg,Tungro Virus,3,3,Tungro Virus,0.99968976,True
+Data/raw/Tungro Virus/312319966_682698013505066_4348395650474933352_n.jpg,Tungro Virus,3,3,Tungro Virus,0.51963073,True
+Data/raw/Tungro Virus/314412150_658301555665728_5783422646742614176_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9135762,True
+Data/raw/Tungro Virus/20231027_091252.jpg,Tungro Virus,3,3,Tungro Virus,0.9999665,True
+Data/raw/Tungro Virus/20231027_084615.jpg,Tungro Virus,3,3,Tungro Virus,0.9003712,True
+Data/raw/Tungro Virus/312733642_5992270867460528_3274104348813363464_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.85461557,False
+Data/raw/Tungro Virus/314663031_5623907384368921_6401477014431942583_n.jpg,Tungro Virus,3,3,Tungro Virus,0.97065294,True
+Data/raw/Tungro Virus/309953022_1153827685530326_5148005179114895078_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.4504031,False
+Data/raw/Tungro Virus/310794444_5566048033503368_8677618128368401793_n.jpg,Tungro Virus,3,3,Tungro Virus,0.8997045,True
+Data/raw/Tungro Virus/20231027_092301.jpg,Tungro Virus,3,3,Tungro Virus,0.9997441,True
+Data/raw/Tungro Virus/312811595_523964712917208_6773961654921321697_n.jpg,Tungro Virus,3,3,Tungro Virus,0.99907935,True
+Data/raw/Tungro Virus/20231027_091201.jpg,Tungro Virus,3,3,Tungro Virus,0.9999794,True
+Data/raw/Tungro Virus/20231027_084702.jpg,Tungro Virus,3,3,Tungro Virus,0.9661945,True
+Data/raw/Tungro Virus/20231027_092549.jpg,Tungro Virus,3,3,Tungro Virus,0.9979691,True
+Data/raw/Tungro Virus/20231027_092913.jpg,Tungro Virus,3,3,Tungro Virus,0.99416566,True
+Data/raw/Tungro Virus/310166255_3160429967601256_6298213693638421337_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9952501,True
+Data/raw/Tungro Virus/310997509_948650016018116_1256797957062704030_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.7926889,False
+Data/raw/Tungro Virus/0a854ee6-4eb7-4a97-8c9e-064b78f96d92.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.6937961,False
+Data/raw/Tungro Virus/310008197_560884219090009_8295696486399650342_n.jpg,Tungro Virus,3,3,Tungro Virus,0.8671737,True
+Data/raw/Tungro Virus/313791326_506608397856473_3402084890261817697_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9548849,True
+Data/raw/Tungro Virus/20231027_090612.jpg,Tungro Virus,3,3,Tungro Virus,0.9985158,True
+Data/raw/Tungro Virus/314411318_662438788806690_4503523376677602665_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.728416,False
+Data/raw/Tungro Virus/20231027_091608.jpg,Tungro Virus,3,3,Tungro Virus,0.99612397,True
+Data/raw/Tungro Virus/20231027_092038.jpg,Tungro Virus,3,3,Tungro Virus,0.99857795,True
+Data/raw/Tungro Virus/20231027_085126.jpg,Tungro Virus,3,3,Tungro Virus,0.9978818,True
+Data/raw/Tungro Virus/314982106_892201005107374_3268459391229799877_n.jpg,Tungro Virus,3,3,Tungro Virus,0.85766816,True
+Data/raw/Tungro Virus/20231027_084322.jpg,Tungro Virus,3,3,Tungro Virus,0.9994505,True
+Data/raw/Tungro Virus/310206884_643854170860834_5690548384887000617_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9825086,True
+Data/raw/Tungro Virus/20231027_092500.jpg,Tungro Virus,3,3,Tungro Virus,0.5946784,True
+Data/raw/Tungro Virus/311039238_698668801694257_5281982016457142340_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.87974274,False
+Data/raw/Tungro Virus/314026876_672345550929921_7581328621022457094_n.jpg,Tungro Virus,3,3,Tungro Virus,0.8340525,True
+Data/raw/Tungro Virus/309950782_484950463598154_7805033458252585635_n.jpg,Tungro Virus,3,3,Tungro Virus,0.97556937,True
+Data/raw/Tungro Virus/311396297_501459351916871_5192016517817698735_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9782568,True
+Data/raw/Tungro Virus/20231027_092542.jpg,Tungro Virus,3,3,Tungro Virus,0.99911004,True
+Data/raw/Tungro Virus/20231027_092144.jpg,Tungro Virus,3,3,Tungro Virus,0.99839133,True
+Data/raw/Tungro Virus/20231027_091014.jpg,Tungro Virus,3,3,Tungro Virus,0.99930954,True
+Data/raw/Tungro Virus/20231027_090454.jpg,Tungro Virus,3,3,Tungro Virus,0.99972063,True
+Data/raw/Tungro Virus/311151036_5554131108036912_1277920390382865385_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.51438874,False
+Data/raw/Tungro Virus/20231027_092109.jpg,Tungro Virus,3,3,Tungro Virus,0.8889007,True
+Data/raw/Tungro Virus/20231027_092152.jpg,Tungro Virus,3,3,Tungro Virus,0.9984901,True
+Data/raw/Tungro Virus/315112388_703565500789296_7591840507813831220_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.9140785,False
+Data/raw/Tungro Virus/20231027_092229.jpg,Tungro Virus,3,3,Tungro Virus,0.9948548,True
+Data/raw/Tungro Virus/314392161_1892003577811837_4999010892914295676_n.jpg,Tungro Virus,3,3,Tungro Virus,0.99390465,True
+Data/raw/Tungro Virus/313276290_810675610261440_6365694331633909071_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9977932,True
+Data/raw/Tungro Virus/309930325_820783729253983_3223355523480106890_n.jpg,Tungro Virus,3,3,Tungro Virus,0.87577397,True
+Data/raw/Tungro Virus/310851825_516937643401410_5833091596939407809_n.jpg,Tungro Virus,3,3,Tungro Virus,0.86465275,True
+Data/raw/Tungro Virus/20231027_092759.jpg,Tungro Virus,3,3,Tungro Virus,0.99993694,True
+Data/raw/Tungro Virus/310430707_562678052339311_9134216316141936573_n (1).jpg,Tungro Virus,3,3,Tungro Virus,0.7764665,True
+Data/raw/Tungro Virus/20231027_091130.jpg,Tungro Virus,3,3,Tungro Virus,0.9792637,True
+Data/raw/Tungro Virus/20231027_091821.jpg,Tungro Virus,3,3,Tungro Virus,0.6275013,True
+Data/raw/Tungro Virus/20231027_092818.jpg,Tungro Virus,3,3,Tungro Virus,0.99998343,True
+Data/raw/Tungro Virus/310965605_2097293530661359_342849557705737694_n.jpg,Tungro Virus,3,3,Tungro Virus,0.9978307,True
+Data/raw/Tungro Virus/310058458_5435377266574873_8991017856371085014_n.jpg,Tungro Virus,3,3,Tungro Virus,0.524442,True
+Data/raw/Tungro Virus/315091661_434064708914940_6396229293228550745_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.9217625,False
+Data/raw/Tungro Virus/20231027_091112.jpg,Tungro Virus,3,3,Tungro Virus,0.98568404,True
+Data/raw/Tungro Virus/312493993_536559831209033_2944407188601078758_n.jpg,Tungro Virus,3,3,Tungro Virus,0.83828455,True
+Data/raw/Tungro Virus/312537215_1197917324271245_6821966797154988651_n.jpg,Tungro Virus,3,3,Tungro Virus,0.50122166,True
+Data/raw/Tungro Virus/313473800_662257422148252_5996496500964280352_n.jpg,Tungro Virus,3,3,Tungro Virus,0.69669473,True
+Data/raw/Tungro Virus/310386967_640800180850901_489249241632020439_n.jpg,Tungro Virus,3,3,Tungro Virus,0.92930526,True
+Data/raw/Tungro Virus/20231027_091703.jpg,Tungro Virus,3,3,Tungro Virus,0.9986854,True
+Data/raw/Tungro Virus/311156425_5670613863029210_5647177995040242266_n.jpg,Tungro Virus,3,3,Tungro Virus,0.43171814,True
+Data/raw/Tungro Virus/312545686_672993700881462_7107649582821136971_n (1).jpg,Tungro Virus,3,3,Tungro Virus,0.9642458,True
+Data/raw/Tungro Virus/20231027_083908.jpg,Tungro Virus,3,3,Tungro Virus,0.5130013,True
+Data/raw/Tungro Virus/310443905_790751088677435_8922078220628597498_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.504648,False
+Data/raw/Tungro Virus/310359156_859753515195754_4139812278162868234_n.jpg,Tungro Virus,3,3,Tungro Virus,0.94576776,True
+Data/raw/Tungro Virus/311228557_1256624291562373_5006144916115853738_n.jpg,Tungro Virus,3,0,Bacterial Leaf Blight,0.56060076,False
+Data/raw/Tungro Virus/20231027_091445.jpg,Tungro Virus,3,3,Tungro Virus,0.9858654,True
+Data/raw/Tungro Virus/20231027_085137.jpg,Tungro Virus,3,3,Tungro Virus,0.9990257,True

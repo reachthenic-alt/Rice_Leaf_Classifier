@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+tf-env313/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw dataset - do not commit images
+Data/raw/
+
+# Trained models - do not commit large model files
+models/*.keras
+models/*.h5
+models/*.weights.h5
+
+# TensorFlow / Keras temporary files
+.keras/
+.checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
